@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T22:07:11Z",
+ "fetched_at": "2026-11-28T22:44:57Z",
  "pending": {
   "commitments": [
    {
@@ -14,7 +14,7 @@
     "away": "Athletico-PR",
     "home": "Mirassol",
     "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "4d2ea8213781adf885ca10c74ddb67aac074e19e6bb5421780c8a077f08bba00",
+    "leaf_hash": "70062a3eb975e18f70e14b8dc0f7917af5a0859692b51054c53ea7b5737e00a4",
     "league_code": "BRA",
     "match_id": "401841330"
    },
@@ -22,7 +22,7 @@
     "away": "Bragantino",
     "home": "Internacional",
     "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "622789a77957fe6c7ac4b0aad9ba9d46cc3715791193232edc3005bff33b33b5",
+    "leaf_hash": "f85055f93a9623b78777f4f0b3cecedf36e2813e0acff340e757517d94fe8140",
     "league_code": "BRA",
     "match_id": "401841331"
    },
@@ -46,7 +46,7 @@
     "away": "Gremio",
     "home": "Corinthians",
     "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "28101899fb24bcbfb1c30a69c3b230b2e961b8fa725f28d1ebaaf582a10191a8",
+    "leaf_hash": "496dbc205a0817f3ae28e11753cb668fc188a4abd19424b86c4ce99dc5996a83",
     "league_code": "BRA",
     "match_id": "401841334"
    },
@@ -70,7 +70,7 @@
     "away": "IF Brommapojkarna",
     "home": "Malmö FF",
     "kickoff": "2026-11-29T14:00:00Z",
-    "leaf_hash": "d065d15fb0057757ef63c09b082aace809dc71db15959509376157130b741987",
+    "leaf_hash": "9a8ace585ba09ee7c429d9ff45faaf7837b18dae476b18e7f2fde1f7669dc662",
     "league_code": "SWE",
     "match_id": "401842891"
    },
@@ -110,7 +110,7 @@
     "away": "BK Hacken",
     "home": "Djurgårdens IF",
     "kickoff": "2026-11-29T14:00:00Z",
-    "leaf_hash": "dd80aab5f6e94a8770e91a1cd7be86185fb3feae5752a08750b9f0b91c0b4a08",
+    "leaf_hash": "18b9a32a2a8eb1ecef86aad5c00bacc1ad041b0c71decab168fc127d0d6c7cee",
     "league_code": "SWE",
     "match_id": "401842896"
    },
@@ -142,7 +142,7 @@
     "away": "Kristiansund",
     "home": "SK Brann",
     "kickoff": "2026-11-29T16:00:00Z",
-    "leaf_hash": "598abe81047628bb6ef49a066decbb8b93a33a010dea7fc46c2b4baed425ec64",
+    "leaf_hash": "b682372ce44061a88cffa1f9eef9b41aedf2722dc40ceb28b38f13e838a3b163",
     "league_code": "NOR",
     "match_id": "401843494"
    },
@@ -150,7 +150,7 @@
     "away": "Aalesund",
     "home": "Fredrikstad",
     "kickoff": "2026-11-29T13:30:00Z",
-    "leaf_hash": "152942d768dac685e26c887ded14137fa29e3979e4a60341f6580d63ebf9df7f",
+    "leaf_hash": "4416e6333785a1a5545d3cffe8c02167b009f92f4a61d40eaf0de17510c72fc9",
     "league_code": "NOR",
     "match_id": "401843495"
    },
@@ -174,7 +174,7 @@
     "away": "Viborg FF",
     "home": "Lyngby",
     "kickoff": "2026-11-29T13:00:00Z",
-    "leaf_hash": "45382e91cb33e1942179c3b8c215d3f0ad99d43d227d81941a68f12a4c451634",
+    "leaf_hash": "3312f558f4e70b2a0b900c1d422eb7e56e341b0c6cc153b1d321cd2ff6ab438d",
     "league_code": "DEN",
     "match_id": "401874500"
    },
@@ -318,7 +318,7 @@
     "away": "Olympique Marseille",
     "home": "Auxerre",
     "kickoff": "2026-11-29T14:00:00Z",
-    "leaf_hash": "8111c056726f286c6fcf4a722cfda068b9714b4d75a181ee28c0c79520d19c51",
+    "leaf_hash": "f2f34b0c9ee16da818e5656133d09771d7298c03483b4a08fbeedfc79b93a3ab",
     "league_code": "FL1",
     "match_id": "401876393"
    },
@@ -350,7 +350,7 @@
     "away": "KRC Genk",
     "home": "St Truiden",
     "kickoff": "2026-11-29T12:30:00Z",
-    "leaf_hash": "8a22860594e4cfa27408800fb5b1b456c16791d0c545cd884c32b1282c028c0f",
+    "leaf_hash": "a8cb93eaa472c620c8283b401fdd6ecbf9bdf1ea6423e590f3fcad7c5b051689",
     "league_code": "B1",
     "match_id": "401878926"
    },
@@ -366,7 +366,7 @@
     "away": "RSC Anderlecht",
     "home": "Antwerp",
     "kickoff": "2026-11-29T15:00:00Z",
-    "leaf_hash": "bda700a72502886ab44e07dffd26b5ca209994188dbf6a1a8926d93ed60392d2",
+    "leaf_hash": "0a478897a77ba13cfa256f295e0eefa45f46d22ff4e39e6ee7729b516916d3aa",
     "league_code": "B1",
     "match_id": "401878928"
    },
@@ -430,7 +430,7 @@
     "away": "Tirol Innsbruck",
     "home": "SK Sturm Graz",
     "kickoff": "2026-11-29T13:30:00Z",
-    "leaf_hash": "f90d0452cc606d48f92e42a60f2d4f5b26d19165de7b69200f2e111b31e619f7",
+    "leaf_hash": "4ba15b09e1818ee8a4af6fcbac400c56ae512846aa65a525f5889e4f0c812cfe",
     "league_code": "AUT",
     "match_id": "401881743"
    },
@@ -486,7 +486,7 @@
     "away": "FC Augsburg",
     "home": "TSG Hoffenheim",
     "kickoff": "2026-11-29T16:30:00Z",
-    "leaf_hash": "6ef9cfb161aff9a61fba616638b22ef44a7c35dd7703bb5bc1c305df18b4d01b",
+    "leaf_hash": "ac46e496554176393c3fe350eb7c64bacfb337a43a3bdc7074819711fd693b51",
     "league_code": "BL1",
     "match_id": "401884725"
    },
@@ -558,7 +558,7 @@
     "away": "Başakşehir",
     "home": "Eyüpspor",
     "kickoff": "2026-11-29T13:00:00Z",
-    "leaf_hash": "9fb17614f1ea5e2745403eaf88189e9b5617dd7bc1d96fd7fb7c006eca279e02",
+    "leaf_hash": "c912aa4ba0c3b568055dc4b57b1d9887c21c9385cd250940a65808969c7c2fed",
     "league_code": "TSL",
     "match_id": "401888242"
    },
@@ -574,7 +574,7 @@
     "away": "Panathinaikos",
     "home": "Atromitos",
     "kickoff": "2026-11-29T15:00:00Z",
-    "leaf_hash": "4df8bfdb1618b376ad1f32d2ce8102f47a132813de1554b3729701437a9ac23e",
+    "leaf_hash": "1167ac3183042f1aa0ae5a71f9f88293c6ca6c9534561c11ec41e738caa5b108",
     "league_code": "G1",
     "match_id": "401896719"
    },
@@ -590,7 +590,7 @@
     "away": "PAOK",
     "home": "AEK Athens",
     "kickoff": "2026-11-29T19:00:00Z",
-    "leaf_hash": "78e8bb65136f784a9224971ca4236e13622ec9d1ad9425b9260dc4cf9bd3ae68",
+    "leaf_hash": "c7b139885ab6bf7025f03478c28256ce0fac46c9b31d4b8ed0a9b78e2eb32277",
     "league_code": "G1",
     "match_id": "401896721"
    },
@@ -662,7 +662,7 @@
     "away": "Independiente",
     "home": "Velez Sarsfield",
     "kickoff": "2026-11-28T23:00:00Z",
-    "leaf_hash": "e7e4cfdf7395a49eff8b242dceb77eb10af925b0d606f7a924776657dd4e4197",
+    "leaf_hash": "66eb2d526de13f0a2bbdb08c0d8f75fcb64e93566a3681e5ed11ce32411c6f5d",
     "league_code": "ARG",
     "match_id": "401936353"
    },
@@ -710,7 +710,7 @@
     "away": "Pogoń Szczecin",
     "home": "Lech Poznan",
     "kickoff": "2026-11-29T13:45:00Z",
-    "leaf_hash": "799bb949a0b9637eababcae4f8066e1f33079509dc5b7c83aeff9b61a394346f",
+    "leaf_hash": "72bbf2acb9e8c959cbe1b33e4f758601d92fcd156f545f5543e3cbfd4a1a8fda",
     "league_code": "POL",
     "match_id": "fotmob-5804052"
    },
@@ -726,7 +726,7 @@
     "away": "Lugano",
     "home": "Luzern",
     "kickoff": "2026-11-29T13:00:00Z",
-    "leaf_hash": "432f9f373b84c7ea47167d3ae1a19d00c9a2be76e28f894da9467180be1b7793",
+    "leaf_hash": "d3fe81f5300e63056d92ab213e1f23dc35b4ccb3bc41b71558419716c087d1c0",
     "league_code": "SUI",
     "match_id": "fotmob-5804305"
    },
@@ -772,8 +772,8 @@
    }
   ],
   "count": 96,
-  "generated_at": "2026-11-28T22:07:11Z",
-  "root": "abb5c5396287c86bfc1044a93f2dd01419d2051c7ffe1d0d0c15a89dc7c859ed",
+  "generated_at": "2026-11-28T22:44:57Z",
+  "root": "d5a770b42de5dd484810802be5d73bcc1f9ca89b5222f8752aa3c3caf704f2de",
   "season_seals": [
    {
     "hash": "cdd86c390a33fd576e69bab3d271baf128c289a0665c0ee340122831eb8e4121",
