@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T21:07:11Z",
+ "fetched_at": "2026-11-29T21:40:33Z",
  "pending": {
   "commitments": [
    {
@@ -9,30 +9,6 @@
     "leaf_hash": "c4dfa579d5face73134e48d93d21bd6ff7e76bd3ae323751a1cf9474e526249d",
     "league_code": "BRA",
     "match_id": "401841328"
-   },
-   {
-    "away": "Athletico-PR",
-    "home": "Mirassol",
-    "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "a111ebf852d17e924fbe4272d5dd1fa0c17df5b76f8345b0dac64bb051662990",
-    "league_code": "BRA",
-    "match_id": "401841330"
-   },
-   {
-    "away": "Bragantino",
-    "home": "Internacional",
-    "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "5afab9bbdb5b1854d43845afbb7c71d33b19581d80db631dcb13b022c367150a",
-    "league_code": "BRA",
-    "match_id": "401841331"
-   },
-   {
-    "away": "Gremio",
-    "home": "Corinthians",
-    "kickoff": "2026-11-29T21:30:00Z",
-    "leaf_hash": "002c74e81dfba5790699fcd14c9ad42e2b39895d1d1ede97ffd9543558c0918a",
-    "league_code": "BRA",
-    "match_id": "401841334"
    },
    {
     "away": "HamKam",
@@ -155,9 +131,9 @@
     "match_id": "fotmob-5853567"
    }
   ],
-  "count": 19,
-  "generated_at": "2026-11-29T21:07:11Z",
-  "root": "8e90692b2f6f49aa599673145a0668986b65caecea88f29d3a4a9a1a0af9125e",
+  "count": 16,
+  "generated_at": "2026-11-29T21:40:34Z",
+  "root": "6c045ca97e3e2d3990aac0e79b760fa6f7226796e0d167c27e598d3de5f002f9",
   "season_seals": [
    {
     "hash": "cdd86c390a33fd576e69bab3d271baf128c289a0665c0ee340122831eb8e4121",
