@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T03:07:13Z",
+ "fetched_at": "2026-11-29T03:41:12Z",
  "pending": {
   "commitments": [
    {
@@ -603,28 +603,12 @@
     "match_id": "401931983"
    },
    {
-    "away": "Monterrey",
-    "home": "Club America",
-    "kickoff": "2026-11-29T03:10:00Z",
-    "leaf_hash": "3a0d2bc720ab411d09d30fbf741b2369d927695337d68334ae4dde7750bba602",
-    "league_code": "MX",
-    "match_id": "401931996"
-   },
-   {
     "away": "Club Leon",
     "home": "Cruz Azul",
     "kickoff": "2026-11-30T03:00:00Z",
     "leaf_hash": "7177287406dd88b5c2810de10dcf8d59d5b97da91c29dd1bd9e28088ea69a678",
     "league_code": "MX",
     "match_id": "401932000"
-   },
-   {
-    "away": "FC Dallas",
-    "home": "Portland Timbers",
-    "kickoff": "2026-11-29T03:30:00Z",
-    "leaf_hash": "506100d637bc26df2b3ee2a389fa0448b0512070902b19db285b67fdc2ded5e0",
-    "league_code": "MLS",
-    "match_id": "401933721"
    },
    {
     "away": "Barracas Central",
@@ -723,9 +707,9 @@
     "match_id": "fotmob-5853567"
    }
   ],
-  "count": 90,
-  "generated_at": "2026-11-29T03:07:14Z",
-  "root": "3ee838f0f123d2fd842f320ea40056294119501776997f20c1ab30eb67d06de2",
+  "count": 88,
+  "generated_at": "2026-11-29T03:41:13Z",
+  "root": "00899cba105856e6515593395a24da6844b09a8d752f1dcf52e09353689efa0e",
   "season_seals": [
    {
     "hash": "cdd86c390a33fd576e69bab3d271baf128c289a0665c0ee340122831eb8e4121",
