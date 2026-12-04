@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T14:07:13Z",
+ "fetched_at": "2026-12-04T14:41:09Z",
  "pending": {
   "commitments": [
    {
@@ -427,10 +427,18 @@
     "match_id": "401882786"
    },
    {
+    "away": "Borussia Dortmund",
+    "home": "Schalke 04",
+    "kickoff": "2026-12-06T14:30:00Z",
+    "leaf_hash": "751557f87a6b15d24d04a09021b83ed580b336899f9ab7e5ab9d5508e32990df",
+    "league_code": "BL1",
+    "match_id": "401884711"
+   },
+   {
     "away": "Hamburger SV",
     "home": "Union Berlin",
     "kickoff": "2026-12-05T14:30:00Z",
-    "leaf_hash": "744e5e2acd34bf205b1ee436f64f68d1edb6b20b0a0af2d3e0aac7409ce5f5f3",
+    "leaf_hash": "256cd4481664ca9b924166154c57234d383b45d20681eb4ab63f679fc7dc9732",
     "league_code": "BL1",
     "match_id": "401884712"
    },
@@ -454,7 +462,7 @@
     "away": "TSG Hoffenheim",
     "home": "SC Freiburg",
     "kickoff": "2026-12-05T14:30:00Z",
-    "leaf_hash": "2b3d3e08feb1bffe8a91f0f4c321c0e1cf5f7b4c38822330e5adbb1a10b3c0af",
+    "leaf_hash": "9a9a54d311e830685ff552d3e42b46cf23eceea668997ea742352675fe61e652",
     "league_code": "BL1",
     "match_id": "401884715"
    },
@@ -606,7 +614,7 @@
     "away": "Widzew Lodz",
     "home": "Cracovia",
     "kickoff": "2026-12-05T13:45:00Z",
-    "leaf_hash": "968247ac690db085d8492f1a6680257723c6f431cd906d09d47fa5174d53b4c6",
+    "leaf_hash": "61421848d65b5479a6362b4408bbbcb5d5b2ef3e825edd30f7e43b5d087dbc36",
     "league_code": "POL",
     "match_id": "fotmob-5804058"
    },
@@ -638,7 +646,7 @@
     "away": "Rakow",
     "home": "Radomiak Radom",
     "kickoff": "2026-12-06T11:15:00Z",
-    "leaf_hash": "5c02c210bbfd63e0a3b4c31a6d43a722952eff91757f5b8e225bb632e9536c6a",
+    "leaf_hash": "72812eedb83277055fe0a345427a06ee50dcd0bb0d03aef13176a25a16362cba",
     "league_code": "POL",
     "match_id": "fotmob-5804063"
    },
@@ -723,9 +731,9 @@
     "match_id": "fotmob-5853575"
    }
   ],
-  "count": 90,
-  "generated_at": "2026-12-04T14:07:14Z",
-  "root": "59d12b6b71773f208bf49e944f1f8951df50d708fb6b85ae966b2d148a30a2d0",
+  "count": 91,
+  "generated_at": "2026-12-04T14:41:09Z",
+  "root": "199bfbb0895cd9fa5ce927e126a86090a7577cb36de0b97e39d651badb2997d7",
   "season_seals": [
    {
     "hash": "cdd86c390a33fd576e69bab3d271baf128c289a0665c0ee340122831eb8e4121",
