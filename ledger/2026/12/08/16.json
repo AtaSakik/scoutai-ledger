@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T16:07:23Z",
+ "fetched_at": "2026-12-08T16:34:58Z",
  "pending": {
   "commitments": [
    {
@@ -30,7 +30,7 @@
     "away": "Slavia Prague",
     "home": "Bayern Munich",
     "kickoff": "2026-12-08T20:00:00Z",
-    "leaf_hash": "088c5957a2b8275113a88fba172fdcb8d8012aae7d19b8778039764593ae7b5e",
+    "leaf_hash": "d1d5b9befe7b75f3512dcfe4176d0a84dd8e823b472a9172521178c50627d7eb",
     "league_code": "CL",
     "match_id": "401915284"
    },
@@ -134,7 +134,7 @@
     "away": "RB Leipzig",
     "home": "Manchester United",
     "kickoff": "2026-12-08T20:00:00Z",
-    "leaf_hash": "f7aed73ef06cd5748d6b5383d1a7f8bd80dd5d22a824132b36c05bf94bb2818e",
+    "leaf_hash": "6cf59dce5fb533011fa6f8729facbc286161e33ea4ecf39d0be6aa567f554d10",
     "league_code": "CL",
     "match_id": "401915371"
    },
@@ -164,8 +164,8 @@
    }
   ],
   "count": 20,
-  "generated_at": "2026-12-08T16:07:24Z",
-  "root": "95262a71522beed81113ded555024ab66a99ca1bfdd889c8cc780cf262e5ae37",
+  "generated_at": "2026-12-08T16:34:58Z",
+  "root": "70c445748f08f02153bdae79cf1892a462b4182df71c4dfea02d39bb3302e5d8",
   "season_seals": [
    {
     "hash": "cdd86c390a33fd576e69bab3d271baf128c289a0665c0ee340122831eb8e4121",
