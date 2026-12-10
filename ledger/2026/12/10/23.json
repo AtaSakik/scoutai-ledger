@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T23:07:10Z",
+ "fetched_at": "2026-12-10T23:59:18Z",
  "pending": {
   "commitments": [
    {
@@ -403,6 +403,14 @@
     "match_id": "401896804"
    },
    {
+    "away": "Charlotte",
+    "home": "New England Revolution",
+    "kickoff": "2026-12-12T23:30:00Z",
+    "leaf_hash": "adb7d3310b4cb1803f5524ca3277cfcf93c93ff2bf6a346746a5af2953cb6056",
+    "league_code": "MLS",
+    "match_id": "401938766"
+   },
+   {
     "away": "River Plate",
     "home": "Rosario Central",
     "kickoff": "2026-12-12T22:00:00Z",
@@ -547,9 +555,9 @@
     "match_id": "tsdb-2503091"
    }
   ],
-  "count": 68,
-  "generated_at": "2026-12-10T23:07:10Z",
-  "root": "052434521b06c8e7bf3528525cff590941eed9a343f39edf6f68295b6e3f04ee",
+  "count": 69,
+  "generated_at": "2026-12-10T23:59:19Z",
+  "root": "2a49e7900b625af8b2975b67952dddd8adff7f9dfefb4e23de07f00fa13e847d",
   "season_seals": [],
   "version": 1
  }
