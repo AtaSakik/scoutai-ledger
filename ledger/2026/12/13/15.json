@@ -1,0 +1,388 @@
+{
+ "fetched_at": "2026-12-13T15:07:10Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Sarpsborg 08",
+    "home": "Bodø/Glimt",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "16e65038c7a0d708bb663f23664ec0250e70a45378d0618936cdeb3892423241",
+    "league_code": "NOR",
+    "match_id": "401843507"
+   },
+   {
+    "away": "Aalesund",
+    "home": "SK Brann",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "332172ae3d08c4db16eb0d4bd7c1b8a06bc2a2e354881685685a9d4e6c956015",
+    "league_code": "NOR",
+    "match_id": "401843508"
+   },
+   {
+    "away": "Molde FK",
+    "home": "Fredrikstad",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "badd9c16c8b17919a93ae881f59c6ef2b7e6ef8691366e6677fde9fcf649305b",
+    "league_code": "NOR",
+    "match_id": "401843509"
+   },
+   {
+    "away": "HamKam",
+    "home": "Viking FK",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "30b2f444082c4a176f6d1bf96f2734d08d4824221a8207c756045b4b3dfdfa86",
+    "league_code": "NOR",
+    "match_id": "401843510"
+   },
+   {
+    "away": "KFUM Oslo",
+    "home": "Rosenborg BK",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "c5b86abbeb14ed68f5647bbee5e0dfa9d14645471981f4b9558da2906707da1e",
+    "league_code": "NOR",
+    "match_id": "401843511"
+   },
+   {
+    "away": "Vålerenga",
+    "home": "Sandefjord",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "ba0ec02b53e0559f4166be9fe0fc3b57c4f403483035e4797f716ffe23eb2bdb",
+    "league_code": "NOR",
+    "match_id": "401843512"
+   },
+   {
+    "away": "Kristiansund",
+    "home": "Start",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "c936a5ddfd3df05b7e4b2152f7ce6bbb0b813d0d9947f4fcd6bdbdb51ac83e08",
+    "league_code": "NOR",
+    "match_id": "401843513"
+   },
+   {
+    "away": "Tromsø",
+    "home": "Lillestrøm",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "f2712552d759042218de2c3b814868968d0236b4efe3199162af01e118415dc6",
+    "league_code": "NOR",
+    "match_id": "401843514"
+   },
+   {
+    "away": "Fiorentina",
+    "home": "Parma",
+    "kickoff": "2026-12-13T17:00:00Z",
+    "leaf_hash": "072fb13b78c9336af73436b97074c9b35010fda2f86f52ed2e345dd13cb311fd",
+    "league_code": "SA",
+    "match_id": "401874761"
+   },
+   {
+    "away": "AC Monza",
+    "home": "Juventus",
+    "kickoff": "2026-12-14T19:45:00Z",
+    "leaf_hash": "1d51bc55054a1fdae5d2c45eac67530e9605e53f3519dec67836c81c54701e56",
+    "league_code": "SA",
+    "match_id": "401874783"
+   },
+   {
+    "away": "AC Milan",
+    "home": "Napoli",
+    "kickoff": "2026-12-13T19:45:00Z",
+    "leaf_hash": "b462e30913c3fd96b48c9414edbafdc800746d444fbc2a2ed0d4bef09038fbca",
+    "league_code": "SA",
+    "match_id": "401875028"
+   },
+   {
+    "away": "Genoa",
+    "home": "Atalanta",
+    "kickoff": "2026-12-14T17:30:00Z",
+    "leaf_hash": "3bd29539666712acb5a6dd50828736a0e93d0a0e2015c827eb92731ce231ab1f",
+    "league_code": "SA",
+    "match_id": "401875032"
+   },
+   {
+    "away": "Nijmegen",
+    "home": "AZ Alkmaar",
+    "kickoff": "2026-12-13T15:45:00Z",
+    "leaf_hash": "56823be6371bd12d49d9e8f89b16c534507e0148ad32e02f6a5395a76f768ae5",
+    "league_code": "DED",
+    "match_id": "401875519"
+   },
+   {
+    "away": "Cambuur",
+    "home": "Ajax",
+    "kickoff": "2026-12-13T19:00:00Z",
+    "leaf_hash": "1342864dc51ab54ab5e185c2a5bc49c8ab91728739721c4c2a95f2d62194b434",
+    "league_code": "DED",
+    "match_id": "401875520"
+   },
+   {
+    "away": "Olympique Marseille",
+    "home": "Olympique Lyon",
+    "kickoff": "2026-12-13T19:45:00Z",
+    "leaf_hash": "425caae323ef90d631e73af68df562b501fea9bafa5b1792e92c839ac3e7c7db",
+    "league_code": "FL1",
+    "match_id": "401876368"
+   },
+   {
+    "away": "AS Monaco",
+    "home": "Stade Rennais",
+    "kickoff": "2026-12-13T16:15:00Z",
+    "leaf_hash": "3f6d2a7ad8ca235faa8255838b2a5c69b27dadfa3205b74578bd829ddc7805ac",
+    "league_code": "FL1",
+    "match_id": "401876369"
+   },
+   {
+    "away": "Union SG",
+    "home": "KV Mechelen",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "leaf_hash": "9f27246c3ab9078bdc01a534ca555ce28486896e16f2e10d301bfb004529c475",
+    "league_code": "B1",
+    "match_id": "401878916"
+   },
+   {
+    "away": "St Truiden",
+    "home": "KAA Gent",
+    "kickoff": "2026-12-13T18:15:00Z",
+    "leaf_hash": "0130f070184245b95f9b15ffdf234f98b42ea725721e75129f4289cf8d40a67d",
+    "league_code": "B1",
+    "match_id": "401878917"
+   },
+   {
+    "away": "Tottenham Hotspur",
+    "home": "Hull City",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "leaf_hash": "0250b05778df5a74eb9410488c7ab5a9ae7c87475a23cd41dbe1c9952bcf72e4",
+    "league_code": "PL",
+    "match_id": "401879205"
+   },
+   {
+    "away": "Manchester United",
+    "home": "Crystal Palace",
+    "kickoff": "2026-12-13T19:00:00Z",
+    "leaf_hash": "db54923883c9cd3bc6933f61bc02b05311825fca46ca3e93011330289386cfea",
+    "league_code": "PL",
+    "match_id": "401879207"
+   },
+   {
+    "away": "Aston Villa",
+    "home": "Coventry City",
+    "kickoff": "2026-12-13T16:30:00Z",
+    "leaf_hash": "05df78409ed346df24f44b6fde1a361ee79491823c9e51c9fbcfff4cd07843f4",
+    "league_code": "PL",
+    "match_id": "401879208"
+   },
+   {
+    "away": "Austria Wien",
+    "home": "LASK Linz",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "0b47102107bb41746a390c85cd1e4024b98ddaac005f760c2fc7bf2f435b316b",
+    "league_code": "AUT",
+    "match_id": "401881730"
+   },
+   {
+    "away": "Getafe CF",
+    "home": "Real Sociedad",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "leaf_hash": "ae60634a89f46d8f515228286e2a945fc6b1b4615689df956543764da8851b1e",
+    "league_code": "PD",
+    "match_id": "401882768"
+   },
+   {
+    "away": "CA Osasuna",
+    "home": "Real Madrid",
+    "kickoff": "2026-12-13T20:00:00Z",
+    "leaf_hash": "21b1b67e2e7e44f898e1e3ea255e596e0d76226bea9cff1c2c37a2c989417fd8",
+    "league_code": "PD",
+    "match_id": "401882769"
+   },
+   {
+    "away": "Celta Vigo",
+    "home": "Espanyol",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "leaf_hash": "5dd249b4f85565276d9f69ac5a4ebdf705cbf06d674e4df7175c0ddd690ed143",
+    "league_code": "PD",
+    "match_id": "401882772"
+   },
+   {
+    "away": "Athletic Bilbao",
+    "home": "Deportivo La Coruña",
+    "kickoff": "2026-12-13T15:15:00Z",
+    "leaf_hash": "16d1f1deeff9717553cbfba551fe4e12193651715434d15b5dad98078022fd00",
+    "league_code": "PD",
+    "match_id": "401882774"
+   },
+   {
+    "away": "Bayer 04 Leverkusen",
+    "home": "Werder Bremen",
+    "kickoff": "2026-12-13T18:30:00Z",
+    "leaf_hash": "c494bd090528bd08e582aa149bb8dcb2c87f93a29b923dfe3c814a93929eef07",
+    "league_code": "BL1",
+    "match_id": "401884702"
+   },
+   {
+    "away": "Bayern Munich",
+    "home": "TSG Hoffenheim",
+    "kickoff": "2026-12-13T16:30:00Z",
+    "leaf_hash": "58b39d0385f58e8994585fd4313c8548332a55c10b01da7a63a98f7c57e810fe",
+    "league_code": "BL1",
+    "match_id": "401884707"
+   },
+   {
+    "away": "Alverca",
+    "home": "Vitória de Guimarães",
+    "kickoff": "2026-12-13T18:00:00Z",
+    "leaf_hash": "989e3a94cfbca11c6bc81758f01649ee638b04eb2014ea48d6eb826b0d4d1200",
+    "league_code": "PPL",
+    "match_id": "401885367"
+   },
+   {
+    "away": "Sporting Braga",
+    "home": "Benfica",
+    "kickoff": "2026-12-14T20:15:00Z",
+    "leaf_hash": "fb0b4c8fb212014bddad8b107ee0ed26477bf93f288a81f8d8200447812b6532",
+    "league_code": "PPL",
+    "match_id": "401885368"
+   },
+   {
+    "away": "Estrela da Amadora",
+    "home": "Porto",
+    "kickoff": "2026-12-13T20:30:00Z",
+    "leaf_hash": "ead0582c9270d764fded4963d32b2005dc1dcd93974569055675f852a9ff27cb",
+    "league_code": "PPL",
+    "match_id": "401885369"
+   },
+   {
+    "away": "Famalicao",
+    "home": "Moreirense",
+    "kickoff": "2026-12-13T15:30:00Z",
+    "leaf_hash": "50ab4e7e2b252b5b0c1fbdf11e3b14128434a3a7375d4b479d28dcfc1251616a",
+    "league_code": "PPL",
+    "match_id": "401885370"
+   },
+   {
+    "away": "Nacional",
+    "home": "Casa Pia",
+    "kickoff": "2026-12-13T15:30:00Z",
+    "leaf_hash": "41b4ebd8487336d425ff033d9ef3994d0a38929d7465154f790a33be04c26466",
+    "league_code": "PPL",
+    "match_id": "401885374"
+   },
+   {
+    "away": "Trabzonspor",
+    "home": "Fenerbahçe",
+    "kickoff": "2026-12-13T16:00:00Z",
+    "leaf_hash": "ccebc26daa7604bfd03fe6423fda6da63fb874252ee92ecc5d4df09342dba52d",
+    "league_code": "TSL",
+    "match_id": "401888223"
+   },
+   {
+    "away": "Beşiktaş",
+    "home": "Gaziantep FK",
+    "kickoff": "2026-12-14T17:00:00Z",
+    "leaf_hash": "b4eb1efe934e4196639ac9cb8eb4e74154390cb6ca9c533b3c78b037c1f9da6a",
+    "league_code": "TSL",
+    "match_id": "401888228"
+   },
+   {
+    "away": "Panathinaikos",
+    "home": "PAOK",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "leaf_hash": "6a9387322bc8becd2186b2b762a9b95896b3597908acd32f452a9bddab929592",
+    "league_code": "G1",
+    "match_id": "401896709"
+   },
+   {
+    "away": "OFI",
+    "home": "Kifisia",
+    "kickoff": "2026-12-14T17:00:00Z",
+    "leaf_hash": "c76a3f7021f8f1d79ba7a01e26e8fa1937d44a924caff6a7fbd93db39e151f83",
+    "league_code": "G1",
+    "match_id": "401896711"
+   },
+   {
+    "away": "Volos NFC",
+    "home": "AEK Athens",
+    "kickoff": "2026-12-13T17:00:00Z",
+    "leaf_hash": "aaf13c8e8c87793d4ca5f0db16e6b607ac06eadad2109c7d899a92dcd79ce292",
+    "league_code": "G1",
+    "match_id": "401896713"
+   },
+   {
+    "away": "Cruz Azul",
+    "home": "Guadalajara Chivas",
+    "kickoff": "2026-12-14T02:07:00Z",
+    "leaf_hash": "4377ceb0da27b8a705210212810bd75f8943e0b56e221c13b6761de8f4826137",
+    "league_code": "MX",
+    "match_id": "401938872"
+   },
+   {
+    "away": "Zaglebie",
+    "home": "Piast Gliwice",
+    "kickoff": "2026-12-14T18:00:00Z",
+    "leaf_hash": "bb58b5a07423d7de3215ade12242e7c1aa8788ff6a1682c5faba56a7da08fc7b",
+    "league_code": "POL",
+    "match_id": "tsdb-2490346"
+   },
+   {
+    "away": "Wisla",
+    "home": "GKS Katowice",
+    "kickoff": "2026-12-13T16:30:00Z",
+    "leaf_hash": "712ba292a5d3cefe4bc57af90350eff455583ce0db377b775795474411ba3d21",
+    "league_code": "POL",
+    "match_id": "tsdb-2490348"
+   },
+   {
+    "away": "Thun",
+    "home": "Lugano",
+    "kickoff": "2026-12-13T15:30:00Z",
+    "leaf_hash": "fe998f1a18906d7b50f09790327cd407df93436d68c90f1dcd9ff30bf02f1af5",
+    "league_code": "SUI",
+    "match_id": "tsdb-2493423"
+   },
+   {
+    "away": "Basel",
+    "home": "Sion",
+    "kickoff": "2026-12-13T15:30:00Z",
+    "leaf_hash": "17d1903a5a4fe87bc9c1cb29939d712b6503aa2ee626f763c85af5118f121e13",
+    "league_code": "SUI",
+    "match_id": "tsdb-2493424"
+   },
+   {
+    "away": "Dinamo București",
+    "home": "FC Voluntari",
+    "kickoff": "2026-12-13T15:45:00Z",
+    "leaf_hash": "2a4d57d35b9543b85835b44f77e2ad747ffe906f39c897acc171dcac290df167",
+    "league_code": "ROM",
+    "match_id": "tsdb-2503085"
+   },
+   {
+    "away": "Universitatea Craiova",
+    "home": "FC Arges",
+    "kickoff": "2026-12-14T18:00:00Z",
+    "leaf_hash": "986564f40b943b733a87f4fc8a50e47727661dec4f01a38aee22c5978702cfe1",
+    "league_code": "ROM",
+    "match_id": "tsdb-2503086"
+   },
+   {
+    "away": "UTA Arad",
+    "home": "Rapid București",
+    "kickoff": "2026-12-13T18:30:00Z",
+    "leaf_hash": "25ea9c382413354a9c38425e8334574336af560fbc70b0e491b306a9b185ca1f",
+    "league_code": "ROM",
+    "match_id": "tsdb-2503089"
+   },
+   {
+    "away": "Petrolul Ploiești",
+    "home": "Oțelul Galați",
+    "kickoff": "2026-12-14T17:30:00Z",
+    "leaf_hash": "813ff881f7d06f1020e96e10fd0328be55071c190475cb7043398fb2288dd820",
+    "league_code": "ROM",
+    "match_id": "tsdb-2503090"
+   }
+  ],
+  "count": 47,
+  "generated_at": "2026-12-13T15:07:11Z",
+  "root": "7e1542a0754a0e944861b68474a467c89e6bb3da00f31ba1933fa68c3d55ec6e",
+  "season_seals": [],
+  "version": 1
+ }
+}
