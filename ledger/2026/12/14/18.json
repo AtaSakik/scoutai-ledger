@@ -1,0 +1,52 @@
+{
+ "fetched_at": "2026-12-14T18:07:10Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "AC Monza",
+    "home": "Juventus",
+    "kickoff": "2026-12-14T19:45:00Z",
+    "leaf_hash": "e293f3328a8b7be3adb7ef8fac31c148ccb87b1338529d6ffd7ba5c31b45ef4b",
+    "league_code": "SA",
+    "match_id": "401874783"
+   },
+   {
+    "away": "Tottenham Hotspur",
+    "home": "Hull City",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "leaf_hash": "c4f8b23befbdbb960a6f27f7e634a704e7413b948ff7c8937e7cfffd2b7302fe",
+    "league_code": "PL",
+    "match_id": "401879205"
+   },
+   {
+    "away": "Celta Vigo",
+    "home": "Espanyol",
+    "kickoff": "2026-12-14T20:00:00Z",
+    "leaf_hash": "90b85e593b7dbd2ccafe63c2328b14ab063d4725da6b1d4144adfd85bee79bb2",
+    "league_code": "PD",
+    "match_id": "401882772"
+   },
+   {
+    "away": "Sporting Braga",
+    "home": "Benfica",
+    "kickoff": "2026-12-14T20:15:00Z",
+    "leaf_hash": "60dfc25321a6e2fca1088e3a39ba670aeae42f8ecfcd679d5481fa2346087c04",
+    "league_code": "PPL",
+    "match_id": "401885368"
+   },
+   {
+    "away": "AEK Athens",
+    "home": "Atromitos",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "leaf_hash": "360bdbf4829e6142b9195472747d9721072efd4c8ec4c023e224fdc3f43a81ec",
+    "league_code": "G1",
+    "match_id": "401896749"
+   }
+  ],
+  "count": 5,
+  "generated_at": "2026-12-14T18:07:11Z",
+  "root": "305be0307807a8b5e17ff85be72090e7e6057f0e8bb74b3621d58e5ac4fd6745",
+  "season_seals": [],
+  "version": 1
+ }
+}
