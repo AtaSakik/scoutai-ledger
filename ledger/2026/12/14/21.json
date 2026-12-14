@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-14T21:07:13Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "AEK Athens",
+    "home": "Atromitos",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "leaf_hash": "4351e91395f9312ccab6fd10465045f66c5db521a46cc13832ca6f818d907e4d",
+    "league_code": "G1",
+    "match_id": "401896749"
+   },
+   {
+    "away": "Pogoń Szczecin",
+    "home": "Jagiellonia",
+    "kickoff": "2026-12-16T17:00:00Z",
+    "leaf_hash": "9b270bd61b8ec6bfb2afc1b89b4175601dd56dc1b4f69ac8d69aff7f8ca50696",
+    "league_code": "POL",
+    "match_id": "tsdb-2490216"
+   }
+  ],
+  "count": 2,
+  "generated_at": "2026-12-14T21:07:13Z",
+  "root": "57b4ce4930a9c295455aeb8e8e0fd697f5aa6b0d7c02d0a4be8f3221dfaae0da",
+  "season_seals": [],
+  "version": 1
+ }
+}
