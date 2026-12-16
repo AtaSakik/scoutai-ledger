@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T18:07:21Z",
+ "fetched_at": "2026-12-16T18:52:44Z",
  "pending": {
   "commitments": [
    {
@@ -86,7 +86,7 @@
     "away": "Lazio",
     "home": "Frosinone",
     "kickoff": "2026-12-18T17:30:00Z",
-    "leaf_hash": "a5aed4390564f2e07e419e0087077ef96ef247ff182902f96b7cfe0a6da11456",
+    "leaf_hash": "14509ce6a62e9ef72548d85915042b313fbd05600edaf8c2df4eab76f9e2da2e",
     "league_code": "SA",
     "match_id": "401875016"
    },
@@ -94,7 +94,7 @@
     "away": "Fenerbahçe",
     "home": "Kasımpaşa",
     "kickoff": "2026-12-18T17:00:00Z",
-    "leaf_hash": "df9937773a78e94c9c8aef6d859cb7b354c405d4d108c1f1aea2dc4774d3682e",
+    "leaf_hash": "5e55f730fd6f4a28440a0ea8f063cf364f9df2a3a8a5073ef17ac2f51867f483",
     "league_code": "TSL",
     "match_id": "401888219"
    },
@@ -196,8 +196,8 @@
    }
   ],
   "count": 24,
-  "generated_at": "2026-12-16T18:07:22Z",
-  "root": "e8379ca67005a14c7a8e1f22cffd2634dc06cb0a4ad9f5f5c45a6fd4e174b1af",
+  "generated_at": "2026-12-16T18:52:44Z",
+  "root": "5b63f4e2a3a8ba8cab5c5755bc85f11805832b2c91f9f7160df493a2e76db89c",
   "season_seals": [],
   "version": 1
  }
