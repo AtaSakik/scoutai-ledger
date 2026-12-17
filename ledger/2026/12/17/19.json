@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T19:07:13Z",
+ "fetched_at": "2026-12-17T19:41:03Z",
  "pending": {
   "commitments": [
    {
@@ -451,6 +451,14 @@
     "match_id": "836644025043"
    },
    {
+    "away": "Zurich",
+    "home": "Basel",
+    "kickoff": "2026-12-19T19:30:00Z",
+    "leaf_hash": "e4a016448c24ec01797e29dd2629018088d98066c0d20ac99308358124c67aa2",
+    "league_code": "SUI",
+    "match_id": "tsdb-2493428"
+   },
+   {
     "away": "Luzern",
     "home": "Grasshoppers",
     "kickoff": "2026-12-19T17:00:00Z",
@@ -507,9 +515,9 @@
     "match_id": "tsdb-2503099"
    }
   ],
-  "count": 63,
-  "generated_at": "2026-12-17T19:07:14Z",
-  "root": "b224f06500e429a39797883f7e5ae500d13094be036771b883e0b9bf709e4554",
+  "count": 64,
+  "generated_at": "2026-12-17T19:41:03Z",
+  "root": "9cbf1f8c76c4a375c8aa3433440e15d1a5e4c04abdff0d53cbd1ec918c84a055",
   "season_seals": [],
   "version": 1
  }
