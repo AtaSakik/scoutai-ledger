@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T17:07:15Z",
+ "fetched_at": "2026-12-18T17:39:43Z",
  "pending": {
   "commitments": [
    {
@@ -41,14 +41,6 @@
     "leaf_hash": "76e8d2f40a2fb969543b21ef46d21a967bcdb70b4ac2ec66792e35da465cdc97",
     "league_code": "SA",
     "match_id": "401874996"
-   },
-   {
-    "away": "Lazio",
-    "home": "Frosinone",
-    "kickoff": "2026-12-18T17:30:00Z",
-    "leaf_hash": "ef3cb1d5662ef29f87fb242c438b14c0cf7daef93350e5f8d1b7bfb5894c5d1b",
-    "league_code": "SA",
-    "match_id": "401875016"
    },
    {
     "away": "Como",
@@ -211,6 +203,14 @@
     "match_id": "401878740"
    },
    {
+    "away": "Club Brugge",
+    "home": "Union SG",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "leaf_hash": "2eebaec2ea2fccd1e0d3e4ff5730eb8d8d89876a8ecd66777f844529faef041e",
+    "league_code": "B1",
+    "match_id": "401878908"
+   },
+   {
     "away": "KV Kortrijk",
     "home": "St Truiden",
     "kickoff": "2026-12-20T15:00:00Z",
@@ -347,6 +347,14 @@
     "match_id": "401882760"
    },
    {
+    "away": "Levante UD",
+    "home": "Getafe CF",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "leaf_hash": "3b7976b32a2b909e98b7201402de0ecc8dd2bc4ca464a8d77e2f747a54f1146c",
+    "league_code": "PD",
+    "match_id": "401882761"
+   },
+   {
     "away": "Real Sociedad",
     "home": "Barcelona",
     "kickoff": "2026-12-19T20:00:00Z",
@@ -361,6 +369,14 @@
     "leaf_hash": "a1c591e9afce46539c32c17369866eac7047c8cf2735c4cdfea0615508abdf27",
     "league_code": "PD",
     "match_id": "401882764"
+   },
+   {
+    "away": "Elche CF",
+    "home": "Deportivo Alavés",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "leaf_hash": "683fc7d8595f66a7860f2379cae68f8f88fcb767ee10c8f0792a0dcc1f28ad2d",
+    "league_code": "PD",
+    "match_id": "401882766"
    },
    {
     "away": "Hamburger SV",
@@ -523,6 +539,14 @@
     "match_id": "401896706"
    },
    {
+    "away": "AEK Athens",
+    "home": "Aris",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "leaf_hash": "39276de4fd6f788b623b4451585b07388332013e6ae8e314d30bca2cebd2d3ad",
+    "league_code": "G1",
+    "match_id": "401896707"
+   },
+   {
     "away": "PAOK",
     "home": "Asteras Tripolis",
     "kickoff": "2026-12-19T17:30:00Z",
@@ -643,9 +667,9 @@
     "match_id": "tsdb-2503099"
    }
   ],
-  "count": 80,
-  "generated_at": "2026-12-18T17:07:15Z",
-  "root": "3874e74e5f2325a7932de6a3e16f0b44649a9d1fdbe4934f10a283e03c0dd6d3",
+  "count": 83,
+  "generated_at": "2026-12-18T17:39:43Z",
+  "root": "95206cedfefdbb7e81f3d2fc0a00c7c7a4a5244080ad0f33e7958dc130992537",
   "season_seals": [],
   "version": 1
  }
