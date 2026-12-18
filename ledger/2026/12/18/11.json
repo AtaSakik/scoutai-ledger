@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T11:07:16Z",
+ "fetched_at": "2026-12-18T11:16:01Z",
  "pending": {
   "commitments": [
    {
@@ -49,6 +49,14 @@
     "leaf_hash": "27c6a796e20c5fa0899b87537960f9be29a4f85e80fbb8155ec4cf4c7ec7e067",
     "league_code": "DED",
     "match_id": "401875503"
+   },
+   {
+    "away": "ADO Den Haag",
+    "home": "Nijmegen",
+    "kickoff": "2026-12-20T11:15:00Z",
+    "leaf_hash": "026ffe151b3f5c3a6fd15d008d1d804eca732af5b73a98032d7461b0641df9e3",
+    "league_code": "DED",
+    "match_id": "401875506"
    },
    {
     "away": "Sparta Rotterdam",
@@ -427,9 +435,9 @@
     "match_id": "tsdb-2503099"
    }
   ],
-  "count": 53,
-  "generated_at": "2026-12-18T11:07:17Z",
-  "root": "73fdee88b8ac295b4fde7a00a82be800379615f448b7e625571671544e4bebde",
+  "count": 54,
+  "generated_at": "2026-12-18T11:16:02Z",
+  "root": "9a0b4cb4e899fd63892270c75db781f34983fdc8201aede647b879a403d23096",
   "season_seals": [],
   "version": 1
  }
