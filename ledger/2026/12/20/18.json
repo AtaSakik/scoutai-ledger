@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T18:07:15Z",
+ "fetched_at": "2026-12-20T18:15:28Z",
  "pending": {
   "commitments": [
    {
@@ -17,14 +17,6 @@
     "leaf_hash": "a69afa1d9dc714c39cd02f7dc357e784aaab3c3ada3da109309abab04bac48bd",
     "league_code": "DED",
     "match_id": "401875505"
-   },
-   {
-    "away": "KAA Gent",
-    "home": "KVC Westerlo",
-    "kickoff": "2026-12-20T18:15:00Z",
-    "leaf_hash": "b3a17bc39300364d19ee38ec51b5971a04515c9e46c3dab333f13fea98a10688",
-    "league_code": "B1",
-    "match_id": "401878907"
    },
    {
     "away": "Aston Villa",
@@ -99,9 +91,9 @@
     "match_id": "tsdb-2503092"
    }
   ],
-  "count": 12,
-  "generated_at": "2026-12-20T18:07:16Z",
-  "root": "f50e32c9c2b568908aa8286deea9a1fe4c45965ed30be75919926a21041b9476",
+  "count": 11,
+  "generated_at": "2026-12-20T18:15:29Z",
+  "root": "3b4acd3d3847170d8c00cc2faa5357acf3497d17c1affcfdc106f02bc1e553f2",
   "season_seals": [],
   "version": 1
  }
