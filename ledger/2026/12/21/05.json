@@ -1,0 +1,76 @@
+{
+ "fetched_at": "2026-12-21T05:07:15Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Aston Villa",
+    "home": "Chelsea",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "leaf_hash": "675ec585d6ef7b1ef54fef032918d3d903bbf44e00f8c7d943afeb1a60fa47a1",
+    "league_code": "PL",
+    "match_id": "401879202"
+   },
+   {
+    "away": "Real Betis",
+    "home": "Athletic Bilbao",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "leaf_hash": "f4dcf196d0f1a08535a2c5430b0d4ef327ed02f0be282d5edb93ee7b5055e1b8",
+    "league_code": "PD",
+    "match_id": "401882765"
+   },
+   {
+    "away": "Estoril",
+    "home": "Sporting CP",
+    "kickoff": "2026-12-22T20:45:00Z",
+    "leaf_hash": "b2d50fe94a2d69b7ac8a9d3f15af4f5632e03162aa1466245b7080ce8a584449",
+    "league_code": "PPL",
+    "match_id": "401885358"
+   },
+   {
+    "away": "Benfica",
+    "home": "Rio Ave",
+    "kickoff": "2026-12-21T18:45:00Z",
+    "leaf_hash": "26d24f6b3861c963b580bd5cbedd625f1b9e5fe3fc8537714e3f8107f2600969",
+    "league_code": "PPL",
+    "match_id": "401885360"
+   },
+   {
+    "away": "Porto",
+    "home": "Famalicao",
+    "kickoff": "2026-12-21T20:45:00Z",
+    "leaf_hash": "3e48a7e3e5c37b73e2a810a519c3b65e0c5a7c6430a8cb0907b31c4fdfc2a2f6",
+    "league_code": "PPL",
+    "match_id": "401885362"
+   },
+   {
+    "away": "Academico Viseu",
+    "home": "Sporting Braga",
+    "kickoff": "2026-12-22T18:45:00Z",
+    "leaf_hash": "32350d22d6f18ad5f674b1e4bb0c47f019aaca8bd124d9ee4c2b6fc52d8e2951",
+    "league_code": "PPL",
+    "match_id": "401885363"
+   },
+   {
+    "away": "Kocaelispor",
+    "home": "Trabzonspor",
+    "kickoff": "2026-12-21T17:00:00Z",
+    "leaf_hash": "126123f25a5e12169b271407e0e2ba0fcf04ec6ee19e118184208a2cb6800a95",
+    "league_code": "TSL",
+    "match_id": "401888220"
+   },
+   {
+    "away": "Oțelul Galați",
+    "home": "Universitatea Craiova",
+    "kickoff": "2026-12-21T18:00:00Z",
+    "leaf_hash": "1bc2fc859481c4a2de154b73a2a1b0ab6c6be7b79bae52604aedf0cbe1097a97",
+    "league_code": "ROM",
+    "match_id": "tsdb-2503092"
+   }
+  ],
+  "count": 8,
+  "generated_at": "2026-12-21T05:07:16Z",
+  "root": "e6f277f941c3bfac00a636a9985c0416936e0b3f662b475ffaaefe3c5d6fe3e4",
+  "season_seals": [],
+  "version": 1
+ }
+}
