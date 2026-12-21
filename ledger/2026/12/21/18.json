@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T18:07:33Z",
+ "fetched_at": "2026-12-21T18:51:48Z",
  "pending": {
   "commitments": [
    {
@@ -27,14 +27,6 @@
     "match_id": "401885358"
    },
    {
-    "away": "Benfica",
-    "home": "Rio Ave",
-    "kickoff": "2026-12-21T18:45:00Z",
-    "leaf_hash": "e6dafa936f119fa7fc1a292ff84ba62f296890d166d0600945453f46afb71e4f",
-    "league_code": "PPL",
-    "match_id": "401885360"
-   },
-   {
     "away": "Porto",
     "home": "Famalicao",
     "kickoff": "2026-12-21T20:45:00Z",
@@ -59,9 +51,9 @@
     "match_id": "401896717"
    }
   ],
-  "count": 7,
-  "generated_at": "2026-12-21T18:07:33Z",
-  "root": "c78f485781d757c7f023931f6748f3b682abf6197738afde9633bd4d7c2a4b3f",
+  "count": 6,
+  "generated_at": "2026-12-21T18:51:49Z",
+  "root": "9ef2750925e496ac67cc12a8442f969ac8bdcff6797922eb85d3bae72eded615",
   "season_seals": [],
   "version": 1
  }
