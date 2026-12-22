@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-22T05:07:17Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Estoril",
+    "home": "Sporting CP",
+    "kickoff": "2026-12-22T20:45:00Z",
+    "leaf_hash": "0ebbaf8c8ce65822c6fd4ac1b72f4f07c9a2bb3c2f8ffbad585511c1e2d0cf8f",
+    "league_code": "PPL",
+    "match_id": "401885358"
+   },
+   {
+    "away": "Academico Viseu",
+    "home": "Sporting Braga",
+    "kickoff": "2026-12-22T18:45:00Z",
+    "leaf_hash": "f58ad7c63d8ba8d6f7ebba554aee6208263f4875c57f444e82403950fc443dab",
+    "league_code": "PPL",
+    "match_id": "401885363"
+   },
+   {
+    "away": "AEK Athens",
+    "home": "Olympiacos",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "leaf_hash": "13382679fe72d0ee41bcf5d345de5b1e30726fb78d651ee77a67bf1cec633791",
+    "league_code": "G1",
+    "match_id": "401896717"
+   }
+  ],
+  "count": 3,
+  "generated_at": "2026-12-22T05:07:17Z",
+  "root": "650f1a1738b1a0a4d3200e76353ab924deeb7715ff9d450af71dddfc37cbe88e",
+  "season_seals": [],
+  "version": 1
+ }
+}
