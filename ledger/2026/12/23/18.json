@@ -1,0 +1,11 @@
+{
+ "fetched_at": "2026-12-23T18:07:19Z",
+ "pending": {
+  "commitments": [],
+  "count": 0,
+  "generated_at": "2026-12-23T18:07:19Z",
+  "root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "season_seals": [],
+  "version": 1
+ }
+}
