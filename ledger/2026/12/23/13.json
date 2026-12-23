@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-23T13:07:16Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "AEK Athens",
+    "home": "Olympiacos",
+    "kickoff": "2026-12-23T18:00:00Z",
+    "leaf_hash": "c0c0a23f07082966350358e21f39acb03e93e5239aa78399cc037729f4822f1d",
+    "league_code": "G1",
+    "match_id": "401896717"
+   }
+  ],
+  "count": 1,
+  "generated_at": "2026-12-23T13:07:16Z",
+  "root": "bf1e71c11c8462a235f36f668960de632e02f0d94ea99be1a3de21b6172fe525",
+  "season_seals": [],
+  "version": 1
+ }
+}
