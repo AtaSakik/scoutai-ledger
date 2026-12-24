@@ -1,0 +1,100 @@
+{
+ "fetched_at": "2026-12-24T15:07:15Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Aberdeen",
+    "home": "St Johnstone",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "e74c288b60a4e5db51b28d1073ff07ba427b10c64be73583e42e5f4e4c38cb9c",
+    "league_code": "SC0",
+    "match_id": "401878297"
+   },
+   {
+    "away": "Dundee United",
+    "home": "Falkirk",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "21fc14ecad162983f779f2d1060183754f92ce432cfbbfd6d72ce548c21031c4",
+    "league_code": "SC0",
+    "match_id": "401878300"
+   },
+   {
+    "away": "St Mirren",
+    "home": "Dundee",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "08013ccaaa3c40c4b6bd13e474af1752f2572954468be19800dcafb8f78554d3",
+    "league_code": "SC0",
+    "match_id": "401878301"
+   },
+   {
+    "away": "Motherwell",
+    "home": "Celtic",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "8466dc6f727312dd20a6b2e66e47140d06e19c7383ed73c0a30eaf623e88989e",
+    "league_code": "SC0",
+    "match_id": "401878302"
+   },
+   {
+    "away": "Bournemouth",
+    "home": "Tottenham Hotspur",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "d7da9fe91e5fc7c6b308297002fc23ad1b3e311f147a27f48d348072445ba8c7",
+    "league_code": "PL",
+    "match_id": "401878731"
+   },
+   {
+    "away": "Brighton and Hove Albion",
+    "home": "Fulham",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "236f58abfeca94cda08d87d7308728538e2ca447074560400209b7982535432a",
+    "league_code": "PL",
+    "match_id": "401878734"
+   },
+   {
+    "away": "Leeds United",
+    "home": "Aston Villa",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "leaf_hash": "f96d851024a5d300bd128036119c6e19b7acecc77f1d73c82d9223e43aca9b2f",
+    "league_code": "PL",
+    "match_id": "401878737"
+   },
+   {
+    "away": "Cercle Brugge",
+    "home": "KV Kortrijk",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "2d5b991a22be5fa1166a3da1cdcefd6d6bb3dd43d562eb79de681e6540b2e5f5",
+    "league_code": "B1",
+    "match_id": "401878903"
+   },
+   {
+    "away": "Charleroi",
+    "home": "Club Brugge",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "leaf_hash": "37f4c69bd2db7ac471b681b3392bbe0ded03009511c150792d660dada3e98aae",
+    "league_code": "B1",
+    "match_id": "401878906"
+   },
+   {
+    "away": "Brentford",
+    "home": "Ipswich Town",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "788166111735b2db23515a3150dab8f2d9c3648cbdf2ea00b85903da1df55c24",
+    "league_code": "PL",
+    "match_id": "401879196"
+   },
+   {
+    "away": "Sunderland",
+    "home": "Everton",
+    "kickoff": "2026-12-26T15:00:00Z",
+    "leaf_hash": "5480f7dc118a1e92c6bfd758ba10b5548deee7907cae2cdf918700c79f35aeaa",
+    "league_code": "PL",
+    "match_id": "401879197"
+   }
+  ],
+  "count": 11,
+  "generated_at": "2026-12-24T15:07:16Z",
+  "root": "fdd71407761cd5441972050697d243db17cae72ae782370a3d3e53fd66f28c63",
+  "season_seals": [],
+  "version": 1
+ }
+}
