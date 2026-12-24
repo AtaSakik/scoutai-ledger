@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-24T13:07:18Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Leeds United",
+    "home": "Aston Villa",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "leaf_hash": "48aff8315b100cb57689ed9abee2675b40e7905ce39f9e17e5380703461d4997",
+    "league_code": "PL",
+    "match_id": "401878737"
+   },
+   {
+    "away": "Charleroi",
+    "home": "Club Brugge",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "leaf_hash": "adf7ed0a3129a3d9b77555c784f454077c56a7029644616e22587fd3809eb3c1",
+    "league_code": "B1",
+    "match_id": "401878906"
+   }
+  ],
+  "count": 2,
+  "generated_at": "2026-12-24T13:07:19Z",
+  "root": "93d6f362e90f7d1a0d31a00a1d1351563b3156af6e5e7189f0114a80123a425f",
+  "season_seals": [],
+  "version": 1
+ }
+}
