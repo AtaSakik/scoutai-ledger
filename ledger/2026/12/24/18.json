@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-24T18:07:16Z",
+ "fetched_at": "2026-12-24T18:39:56Z",
  "pending": {
   "commitments": [
    {
     "away": "Aberdeen",
     "home": "St Johnstone",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "e74c288b60a4e5db51b28d1073ff07ba427b10c64be73583e42e5f4e4c38cb9c",
+    "leaf_hash": "9ad20b67d9b8bf6217591716b9d272e0dba7ea282fec75c890b25349a211938b",
     "league_code": "SC0",
     "match_id": "401878297"
    },
@@ -14,7 +14,7 @@
     "away": "Rangers",
     "home": "Kilmarnock",
     "kickoff": "2026-12-26T17:45:00Z",
-    "leaf_hash": "1b88b291d4a4fa19ad98c4ca5bfa4e1e296e533faabdc80584a2611df70f9552",
+    "leaf_hash": "d5e48e83e05ef8335f47422d6b9b8615d1985ebf37d05f331e9479fc014accc0",
     "league_code": "SC0",
     "match_id": "401878298"
    },
@@ -22,7 +22,7 @@
     "away": "Dundee United",
     "home": "Falkirk",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "21fc14ecad162983f779f2d1060183754f92ce432cfbbfd6d72ce548c21031c4",
+    "leaf_hash": "ecfa3aae10ed39056afc08c97a70db5676f502bcf63f585fd17a54722df08590",
     "league_code": "SC0",
     "match_id": "401878300"
    },
@@ -30,7 +30,7 @@
     "away": "St Mirren",
     "home": "Dundee",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "08013ccaaa3c40c4b6bd13e474af1752f2572954468be19800dcafb8f78554d3",
+    "leaf_hash": "3d810024cb55a1ef72baaef16ef055f15cf302ff0f48b8cbb8435b79d1744201",
     "league_code": "SC0",
     "match_id": "401878301"
    },
@@ -38,7 +38,7 @@
     "away": "Motherwell",
     "home": "Celtic",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "8466dc6f727312dd20a6b2e66e47140d06e19c7383ed73c0a30eaf623e88989e",
+    "leaf_hash": "8064d4183ea529d899218f23f2604cf109155001b266d5346139b2bf90026e50",
     "league_code": "SC0",
     "match_id": "401878302"
    },
@@ -46,7 +46,7 @@
     "away": "Bournemouth",
     "home": "Tottenham Hotspur",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "d7da9fe91e5fc7c6b308297002fc23ad1b3e311f147a27f48d348072445ba8c7",
+    "leaf_hash": "b26c1fbe5ae619185c4a7c476962e1f97314ba46adaeafa1776a89d430d4b3f6",
     "league_code": "PL",
     "match_id": "401878731"
    },
@@ -54,7 +54,7 @@
     "away": "Liverpool",
     "home": "Hull City",
     "kickoff": "2026-12-26T17:30:00Z",
-    "leaf_hash": "8e85f1277bea1c09653335be2e26040a96d4f79c6246cf8217c801d14a87506b",
+    "leaf_hash": "dda410bccfeaab271087c4af9a5659f3bca6b68d568566986008ca538351b805",
     "league_code": "PL",
     "match_id": "401878733"
    },
@@ -62,7 +62,7 @@
     "away": "Brighton and Hove Albion",
     "home": "Fulham",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "236f58abfeca94cda08d87d7308728538e2ca447074560400209b7982535432a",
+    "leaf_hash": "0c0faaf8895138355195cf8488b6628fe10b2525f319a9f1dbb8d45158e89838",
     "league_code": "PL",
     "match_id": "401878734"
    },
@@ -78,7 +78,7 @@
     "away": "KVC Westerlo",
     "home": "Oud-Heverlee Leuven",
     "kickoff": "2026-12-26T17:15:00Z",
-    "leaf_hash": "65b4e5cf97cb201fccf2bf7f078399033f7279112a88bc848870bf1bdf541138",
+    "leaf_hash": "c626988a4daa9570aa41d66713c9facbb383edc7e26c7e2185f9d7bededfe537",
     "league_code": "B1",
     "match_id": "401878902"
    },
@@ -86,7 +86,7 @@
     "away": "Cercle Brugge",
     "home": "KV Kortrijk",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "2d5b991a22be5fa1166a3da1cdcefd6d6bb3dd43d562eb79de681e6540b2e5f5",
+    "leaf_hash": "917606db6aa5a44b718fa036b33460d4dada721b1f0c4625127eea5857d6b2c2",
     "league_code": "B1",
     "match_id": "401878903"
    },
@@ -102,7 +102,7 @@
     "away": "Brentford",
     "home": "Ipswich Town",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "788166111735b2db23515a3150dab8f2d9c3648cbdf2ea00b85903da1df55c24",
+    "leaf_hash": "a9efcbaa57f9a535f8f5347040a5868f5f2781f58c97176a32fb0a2ab3e97545",
     "league_code": "PL",
     "match_id": "401879196"
    },
@@ -110,14 +110,14 @@
     "away": "Sunderland",
     "home": "Everton",
     "kickoff": "2026-12-26T15:00:00Z",
-    "leaf_hash": "5480f7dc118a1e92c6bfd758ba10b5548deee7907cae2cdf918700c79f35aeaa",
+    "leaf_hash": "af3fea48ca9ea0e4d6324ca193c95c50feeb39d66c591c50a011cd93c864db3c",
     "league_code": "PL",
     "match_id": "401879197"
    }
   ],
   "count": 14,
-  "generated_at": "2026-12-24T18:07:17Z",
-  "root": "0fa7d3cb9b15536ee395affdf6c79b4df239419bdf5e659f948acf7e39965a32",
+  "generated_at": "2026-12-24T18:39:57Z",
+  "root": "a3c6fd13da8fe70530eb9e3d7c58e1324afbdec3f2dc813fc078987d55b9c97c",
   "season_seals": [],
   "version": 1
  }
