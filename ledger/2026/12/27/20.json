@@ -1,0 +1,60 @@
+{
+ "fetched_at": "2026-12-27T20:07:34Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Brighton and Hove Albion",
+    "home": "Tottenham Hotspur",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "fd1198052c121b1b299bba2e7f20cae542e12f23f0bf77048d51c98bef75defe",
+    "league_code": "PL",
+    "match_id": "401879186"
+   },
+   {
+    "away": "Leeds United",
+    "home": "Hull City",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "97cded5cb67e1c0732dc573ad39aa4d0b3f8bf9ed17c5ce8a1bb9a110dd24bf4",
+    "league_code": "PL",
+    "match_id": "401879190"
+   },
+   {
+    "away": "Nacional",
+    "home": "Porto",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "leaf_hash": "1c47fcdcea88744f4954747f2ce6ab47801fc5dfd2cd6c18382dd8547fd89e35",
+    "league_code": "PPL",
+    "match_id": "401885352"
+   },
+   {
+    "away": "Sporting Braga",
+    "home": "Marítimo",
+    "kickoff": "2026-12-28T18:00:00Z",
+    "leaf_hash": "f5d6077e095e2d89f801baa461570aadf61dede672e678a7e875a23963f37683",
+    "league_code": "PPL",
+    "match_id": "401885354"
+   },
+   {
+    "away": "Arouca",
+    "home": "Gil Vicente",
+    "kickoff": "2026-12-28T18:45:00Z",
+    "leaf_hash": "3b52f9f69c5299dd5a8c80e3775f498e7271a8ed30f1fefef4bb16383d4ccb98",
+    "league_code": "PPL",
+    "match_id": "401885355"
+   },
+   {
+    "away": "Famalicao",
+    "home": "Casa Pia",
+    "kickoff": "2026-12-29T18:45:00Z",
+    "leaf_hash": "028cc69f3d4609ba0f06bb9bdc8a294dc1aaea083b6d2f255e1625ba464614e7",
+    "league_code": "PPL",
+    "match_id": "401885357"
+   }
+  ],
+  "count": 6,
+  "generated_at": "2026-12-27T20:07:35Z",
+  "root": "7765c3f30e511d64fc2188e19aeed2fd3030dbfda12a378c31fd7a414a7d5bf5",
+  "season_seals": [],
+  "version": 1
+ }
+}
