@@ -1,0 +1,60 @@
+{
+ "fetched_at": "2026-12-27T17:07:18Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Arsenal",
+    "home": "Crystal Palace",
+    "kickoff": "2026-12-27T19:00:00Z",
+    "leaf_hash": "4a6d70ec631fb4fdb4cdc6c2cc0b7c3148e42f00fc44b58927554da298ded98d",
+    "league_code": "PL",
+    "match_id": "401878735"
+   },
+   {
+    "away": "Zulte Waregem",
+    "home": "KV Mechelen",
+    "kickoff": "2026-12-27T18:15:00Z",
+    "leaf_hash": "251e1ad1f2e7527ac0374f8cee65745dc2abe49cb45390da877c3c541a8ce833",
+    "league_code": "B1",
+    "match_id": "401878900"
+   },
+   {
+    "away": "Antwerp",
+    "home": "KAA Gent",
+    "kickoff": "2026-12-27T17:30:00Z",
+    "leaf_hash": "c7eacdbd54d5b238efd173a845d19abbb13988ee74e956422316170bccad6a0a",
+    "league_code": "B1",
+    "match_id": "401878904"
+   },
+   {
+    "away": "Nacional",
+    "home": "Porto",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "leaf_hash": "1c47fcdcea88744f4954747f2ce6ab47801fc5dfd2cd6c18382dd8547fd89e35",
+    "league_code": "PPL",
+    "match_id": "401885352"
+   },
+   {
+    "away": "Sporting Braga",
+    "home": "Marítimo",
+    "kickoff": "2026-12-28T18:00:00Z",
+    "leaf_hash": "3532378608dfb020acad6f7a86e8ca84d7187243f3674393b2a5cbc79ffc673d",
+    "league_code": "PPL",
+    "match_id": "401885354"
+   },
+   {
+    "away": "Arouca",
+    "home": "Gil Vicente",
+    "kickoff": "2026-12-28T18:45:00Z",
+    "leaf_hash": "3b52f9f69c5299dd5a8c80e3775f498e7271a8ed30f1fefef4bb16383d4ccb98",
+    "league_code": "PPL",
+    "match_id": "401885355"
+   }
+  ],
+  "count": 6,
+  "generated_at": "2026-12-27T17:07:19Z",
+  "root": "cc1bf9ef48bd7fb35d58923141180ec046d29d7dcaa914090d186d89dab34033",
+  "season_seals": [],
+  "version": 1
+ }
+}
