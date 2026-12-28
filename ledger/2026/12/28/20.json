@@ -1,0 +1,148 @@
+{
+ "fetched_at": "2026-12-28T20:07:19Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Hearts",
+    "home": "St Johnstone",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "6ac8143807fb34b6405fdf9bd165fab112d35a426b498c9928669e2972b6364d",
+    "league_code": "SC0",
+    "match_id": "401878291"
+   },
+   {
+    "away": "Dundee",
+    "home": "Rangers",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "e61a6f01da7e44c4c950b802a145bae52b7e69dc1b5eb227db6a1b33bf3b5012",
+    "league_code": "SC0",
+    "match_id": "401878292"
+   },
+   {
+    "away": "Falkirk",
+    "home": "Kilmarnock",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "9286a192be37ca33d12ce411b61a16b916d08cf6cb7283a3385d876b3f3df21a",
+    "league_code": "SC0",
+    "match_id": "401878293"
+   },
+   {
+    "away": "St Mirren",
+    "home": "Hibernian",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "d3ae82163a8fae5ca7c0282f50d6d7f9634b92a3c46631937e4a8f15f27a9af5",
+    "league_code": "SC0",
+    "match_id": "401878294"
+   },
+   {
+    "away": "Celtic",
+    "home": "Dundee United",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "76fecc1ac05a0dd5b0f2276dafedab71c6db2ddd49e1cf257b748f3479b923a3",
+    "league_code": "SC0",
+    "match_id": "401878295"
+   },
+   {
+    "away": "Motherwell",
+    "home": "Aberdeen",
+    "kickoff": "2026-12-30T19:45:00Z",
+    "leaf_hash": "6b61cfea1b5b8d4cfa2d04df91e65ef51eb2fb1575d1b927ba566ea2617c5598",
+    "league_code": "SC0",
+    "match_id": "401878296"
+   },
+   {
+    "away": "Brentford",
+    "home": "Coventry City",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "leaf_hash": "7759321332f7ab6e7b0c4d2ddd90a2647cce82f1c60260b6482bb06889ba8aec",
+    "league_code": "PL",
+    "match_id": "401878730"
+   },
+   {
+    "away": "Brighton and Hove Albion",
+    "home": "Tottenham Hotspur",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "1dac6ec8f7e7ffb9b14b32187862506cae79a6d9906b42ebd3e44ddcd81a9725",
+    "league_code": "PL",
+    "match_id": "401879186"
+   },
+   {
+    "away": "Nottingham Forest",
+    "home": "Newcastle United",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "leaf_hash": "1a8d697ccdbe375f67804f95533b16fbd8a7eb78251a0b1f3811385e7b90c46b",
+    "league_code": "PL",
+    "match_id": "401879187"
+   },
+   {
+    "away": "Sunderland",
+    "home": "Manchester United",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "leaf_hash": "40a0a0b1c6755191e4fc7222fc2db7b58454cb4237a1a748f71ac564cb4f6087",
+    "league_code": "PL",
+    "match_id": "401879188"
+   },
+   {
+    "away": "Leeds United",
+    "home": "Hull City",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "f23d23534a975c26b8811b9f064479bbefcbf9765db015cbe4e06e171d428834",
+    "league_code": "PL",
+    "match_id": "401879190"
+   },
+   {
+    "away": "Arsenal",
+    "home": "Fulham",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "leaf_hash": "96e331ba2a5ba3fcd0fa34f6315d616dfd8362ea6fc76be4b1499a29c29ad8de",
+    "league_code": "PL",
+    "match_id": "401879191"
+   },
+   {
+    "away": "Manchester City",
+    "home": "Everton",
+    "kickoff": "2026-12-29T20:15:00Z",
+    "leaf_hash": "880c439a7a1e6ffcaf714ab5297890f1c5aa9745e92b907e566752f0f4ff4309",
+    "league_code": "PL",
+    "match_id": "401879192"
+   },
+   {
+    "away": "Bournemouth",
+    "home": "Crystal Palace",
+    "kickoff": "2026-12-30T19:30:00Z",
+    "leaf_hash": "f5246f3f442d862a6a6cf60ae91aff4e5780740ebcda42c5ff4d17fffc8dfdad",
+    "league_code": "PL",
+    "match_id": "401879193"
+   },
+   {
+    "away": "Sporting CP",
+    "home": "Benfica",
+    "kickoff": "2026-12-29T20:45:00Z",
+    "leaf_hash": "900d0760b2818b9dbeab92cd0eac9329e98aa1e4064b4922b3f0a28727345e22",
+    "league_code": "PPL",
+    "match_id": "401885350"
+   },
+   {
+    "away": "Nacional",
+    "home": "Porto",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "leaf_hash": "faeb2eda683de4e1cbc38b4cdb5a744361a7407537af8206efd659b02ed0883f",
+    "league_code": "PPL",
+    "match_id": "401885352"
+   },
+   {
+    "away": "Famalicao",
+    "home": "Casa Pia",
+    "kickoff": "2026-12-29T18:45:00Z",
+    "leaf_hash": "c32e81b86f7988977dc8d82a85f78c52c7d0ac5a1a3d119580a67bc76ac86ade",
+    "league_code": "PPL",
+    "match_id": "401885357"
+   }
+  ],
+  "count": 17,
+  "generated_at": "2026-12-28T20:07:20Z",
+  "root": "34cac638b46e92ade171db4dfdda1ba5bbe349a72460c576952f101e8813af3c",
+  "season_seals": [],
+  "version": 1
+ }
+}
