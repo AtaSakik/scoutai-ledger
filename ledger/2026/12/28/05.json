@@ -1,0 +1,76 @@
+{
+ "fetched_at": "2026-12-28T05:07:14Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Brighton and Hove Albion",
+    "home": "Tottenham Hotspur",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "1dac6ec8f7e7ffb9b14b32187862506cae79a6d9906b42ebd3e44ddcd81a9725",
+    "league_code": "PL",
+    "match_id": "401879186"
+   },
+   {
+    "away": "Leeds United",
+    "home": "Hull City",
+    "kickoff": "2026-12-29T19:30:00Z",
+    "leaf_hash": "f23d23534a975c26b8811b9f064479bbefcbf9765db015cbe4e06e171d428834",
+    "league_code": "PL",
+    "match_id": "401879190"
+   },
+   {
+    "away": "Manchester City",
+    "home": "Everton",
+    "kickoff": "2026-12-29T20:15:00Z",
+    "leaf_hash": "880c439a7a1e6ffcaf714ab5297890f1c5aa9745e92b907e566752f0f4ff4309",
+    "league_code": "PL",
+    "match_id": "401879192"
+   },
+   {
+    "away": "Sporting CP",
+    "home": "Benfica",
+    "kickoff": "2026-12-29T20:45:00Z",
+    "leaf_hash": "900d0760b2818b9dbeab92cd0eac9329e98aa1e4064b4922b3f0a28727345e22",
+    "league_code": "PPL",
+    "match_id": "401885350"
+   },
+   {
+    "away": "Nacional",
+    "home": "Porto",
+    "kickoff": "2026-12-28T20:45:00Z",
+    "leaf_hash": "bc5c2463efca7a8e83d3758eb8a4793abb6859f8be0dbfee2e687d7c216a5874",
+    "league_code": "PPL",
+    "match_id": "401885352"
+   },
+   {
+    "away": "Sporting Braga",
+    "home": "Marítimo",
+    "kickoff": "2026-12-28T18:00:00Z",
+    "leaf_hash": "81b323722aca3381b853d468184baf4dfbc30e138b72b8088c5cdf753c2a2bb6",
+    "league_code": "PPL",
+    "match_id": "401885354"
+   },
+   {
+    "away": "Arouca",
+    "home": "Gil Vicente",
+    "kickoff": "2026-12-28T18:45:00Z",
+    "leaf_hash": "287bef932f18f35b5ad9ed3bae1007f1db99f064b9ac91e650a5b92a2b6f6a43",
+    "league_code": "PPL",
+    "match_id": "401885355"
+   },
+   {
+    "away": "Famalicao",
+    "home": "Casa Pia",
+    "kickoff": "2026-12-29T18:45:00Z",
+    "leaf_hash": "c32e81b86f7988977dc8d82a85f78c52c7d0ac5a1a3d119580a67bc76ac86ade",
+    "league_code": "PPL",
+    "match_id": "401885357"
+   }
+  ],
+  "count": 8,
+  "generated_at": "2026-12-28T05:07:15Z",
+  "root": "ed3926df31d34ee08ee4cb01a36112acf4c8301552394508955cf7076f102889",
+  "season_seals": [],
+  "version": 1
+ }
+}
