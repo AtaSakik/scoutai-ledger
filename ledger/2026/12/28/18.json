@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T18:07:17Z",
+ "fetched_at": "2026-12-28T18:54:53Z",
  "pending": {
   "commitments": [
    {
@@ -43,14 +43,6 @@
     "match_id": "401885352"
    },
    {
-    "away": "Arouca",
-    "home": "Gil Vicente",
-    "kickoff": "2026-12-28T18:45:00Z",
-    "leaf_hash": "e76590b24632e85b6382da3e76df58fe6789acf584edc146baf31be2d05f5f54",
-    "league_code": "PPL",
-    "match_id": "401885355"
-   },
-   {
     "away": "Famalicao",
     "home": "Casa Pia",
     "kickoff": "2026-12-29T18:45:00Z",
@@ -59,9 +51,9 @@
     "match_id": "401885357"
    }
   ],
-  "count": 7,
-  "generated_at": "2026-12-28T18:07:18Z",
-  "root": "525af73fcc7a6ec171727acdda8bd5bf07a8f5ab220daeb4a633c3e8a00976b5",
+  "count": 6,
+  "generated_at": "2026-12-28T18:54:53Z",
+  "root": "fe07baebaf4a7106b4ac6d153be4e3ee6decaf85cba589a5be1baa243b9f9f73",
   "season_seals": [],
   "version": 1
  }
