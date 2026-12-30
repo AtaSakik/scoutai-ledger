@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-30T21:07:14Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Everton",
+    "home": "Leeds United",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "leaf_hash": "a88db1ead7e110d01b39ccae7a536679fec4c25d68a96d20485b33026b7118dd",
+    "league_code": "PL",
+    "match_id": "401879182"
+   }
+  ],
+  "count": 1,
+  "generated_at": "2026-12-30T21:07:15Z",
+  "root": "53f238cdc947d6ceb8d771d4eda929a5aba9decf02e19f8491eecc3a908c7068",
+  "season_seals": [],
+  "version": 1
+ }
+}
