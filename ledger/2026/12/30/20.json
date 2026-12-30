@@ -1,0 +1,44 @@
+{
+ "fetched_at": "2026-12-30T20:07:18Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Everton",
+    "home": "Leeds United",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "leaf_hash": "a88db1ead7e110d01b39ccae7a536679fec4c25d68a96d20485b33026b7118dd",
+    "league_code": "PL",
+    "match_id": "401879182"
+   },
+   {
+    "away": "Chelsea",
+    "home": "Ipswich Town",
+    "kickoff": "2026-12-30T20:15:00Z",
+    "leaf_hash": "96c8c98985be1fcf006c3f4663972824fc18d9e3f0d0f7ebbec14f9e45661302",
+    "league_code": "PL",
+    "match_id": "401879189"
+   },
+   {
+    "away": "Liverpool",
+    "home": "Aston Villa",
+    "kickoff": "2026-12-30T20:15:00Z",
+    "leaf_hash": "7daace98009fa20766e501305f49cf76e465ddc7e47c263c97ea2cfc686336a9",
+    "league_code": "PL",
+    "match_id": "401879194"
+   },
+   {
+    "away": "Alverca",
+    "home": "Estoril",
+    "kickoff": "2026-12-30T20:15:00Z",
+    "leaf_hash": "1a1e8948ddc522e80008ee62ba2e27473c18917850400de89263f2deca5ffdfb",
+    "league_code": "PPL",
+    "match_id": "401885356"
+   }
+  ],
+  "count": 4,
+  "generated_at": "2026-12-30T20:07:18Z",
+  "root": "9d6dd34b2aa4fdef732494baa0c72d707546a9b87332172c9ccc6b6931d558cb",
+  "season_seals": [],
+  "version": 1
+ }
+}
