@@ -1,0 +1,68 @@
+{
+ "fetched_at": "2026-12-31T14:07:24Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Lazio",
+    "home": "Fiorentina",
+    "kickoff": "2027-01-02T14:00:00Z",
+    "leaf_hash": "deadf127f652725044d2c356a5a0d18276628488e229fc512a073cccf4d9fc79",
+    "league_code": "SA",
+    "match_id": "401875014"
+   },
+   {
+    "away": "Venezia",
+    "home": "Torino",
+    "kickoff": "2027-01-02T14:00:00Z",
+    "leaf_hash": "35bc49ea05414ae22cfdcfc8c1ae533608eb2e11d9cd9f46af5df018b82eba66",
+    "league_code": "SA",
+    "match_id": "401875042"
+   },
+   {
+    "away": "Genoa",
+    "home": "Cagliari",
+    "kickoff": "2027-01-02T11:30:00Z",
+    "leaf_hash": "e4bbbd165fbddb066d8f37be1c2a37a4b10f927fd4a376c395e67e5e7f8752d8",
+    "league_code": "SA",
+    "match_id": "401875057"
+   },
+   {
+    "away": "Dundee United",
+    "home": "Dundee",
+    "kickoff": "2027-01-02T12:30:00Z",
+    "leaf_hash": "3b323694b0fc755e6070e8228404c35277c671b69835ade9b1cbd54034f1be3f",
+    "league_code": "SC0",
+    "match_id": "401878290"
+   },
+   {
+    "away": "Manchester United",
+    "home": "Brighton and Hove Albion",
+    "kickoff": "2027-01-02T12:30:00Z",
+    "leaf_hash": "d3171b3331a49fcfa90ecd930a6adf826dc586bd3435935c1e8ca7ec7fc44532",
+    "league_code": "PL",
+    "match_id": "401878728"
+   },
+   {
+    "away": "Everton",
+    "home": "Leeds United",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "leaf_hash": "68e9b1276e8066297a447e1ec4eef90938f901a99c50a85e310660f2d8f371d1",
+    "league_code": "PL",
+    "match_id": "401879182"
+   },
+   {
+    "away": "Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "kickoff": "2027-01-02T13:00:00Z",
+    "leaf_hash": "48c16c2e37f64360f4d3e030348ffb78bd537524051b3489e4b27ba9f35da656",
+    "league_code": "PD",
+    "match_id": "401882750"
+   }
+  ],
+  "count": 7,
+  "generated_at": "2026-12-31T14:07:24Z",
+  "root": "ee83ea34619db50a71677c803ed6525e431e1f085e86aca98779a10e20c94459",
+  "season_seals": [],
+  "version": 1
+ }
+}
