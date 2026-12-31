@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-31T12:07:29Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Genoa",
+    "home": "Cagliari",
+    "kickoff": "2027-01-02T11:30:00Z",
+    "leaf_hash": "e4bbbd165fbddb066d8f37be1c2a37a4b10f927fd4a376c395e67e5e7f8752d8",
+    "league_code": "SA",
+    "match_id": "401875057"
+   },
+   {
+    "away": "Everton",
+    "home": "Leeds United",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "leaf_hash": "68e9b1276e8066297a447e1ec4eef90938f901a99c50a85e310660f2d8f371d1",
+    "league_code": "PL",
+    "match_id": "401879182"
+   }
+  ],
+  "count": 2,
+  "generated_at": "2026-12-31T12:07:30Z",
+  "root": "3f2553b44b8104485cfe1657bc8efe175e5fdef7360a19b3c79b8c64be738243",
+  "season_seals": [],
+  "version": 1
+ }
+}
