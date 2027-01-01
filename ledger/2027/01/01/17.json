@@ -1,0 +1,340 @@
+{
+ "fetched_at": "2027-01-01T17:07:30Z",
+ "pending": {
+  "commitments": [
+   {
+    "away": "Atalanta",
+    "home": "Udinese",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "leaf_hash": "721fd8fc895492ad33934af3922ed0011ef56a0255cb59bcb71651ec11149034",
+    "league_code": "SA",
+    "match_id": "401874770"
+   },
+   {
+    "away": "Sassuolo",
+    "home": "Inter Milan",
+    "kickoff": "2027-01-03T11:30:00Z",
+    "leaf_hash": "710c0b803383a076ba95620477016671308402af0397340267002083fcc79548",
+    "league_code": "SA",
+    "match_id": "401874793"
+   },
+   {
+    "away": "Lecce",
+    "home": "Como",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "leaf_hash": "ddbabd6154ff27d5087d0d19097fe49a5f06dc700e7f7ab423ffe389bf157350",
+    "league_code": "SA",
+    "match_id": "401874830"
+   },
+   {
+    "away": "AC Milan",
+    "home": "AC Monza",
+    "kickoff": "2027-01-02T19:45:00Z",
+    "leaf_hash": "62620c290c614d8ee0fd797b243b165eb47c5440d62a0abda5c16363ae127c6a",
+    "league_code": "SA",
+    "match_id": "401874986"
+   },
+   {
+    "away": "Lazio",
+    "home": "Fiorentina",
+    "kickoff": "2027-01-02T14:00:00Z",
+    "leaf_hash": "fd027510aaef4c7c8cc295c752d5ebd13b6f3145c1d77b2b1e5235cc674ac93b",
+    "league_code": "SA",
+    "match_id": "401875014"
+   },
+   {
+    "away": "Napoli",
+    "home": "Parma",
+    "kickoff": "2027-01-03T17:00:00Z",
+    "leaf_hash": "f68c377b3204cb3605d3ef566cd656ac6f1542f9d2c9ddd9e3fd58ca4521aebd",
+    "league_code": "SA",
+    "match_id": "401875020"
+   },
+   {
+    "away": "Venezia",
+    "home": "Torino",
+    "kickoff": "2027-01-02T14:00:00Z",
+    "leaf_hash": "a461bbdf0048e838140b9e1bae48e589faee0150bfc0d4200cc2b6b9988c25cb",
+    "league_code": "SA",
+    "match_id": "401875042"
+   },
+   {
+    "away": "Genoa",
+    "home": "Cagliari",
+    "kickoff": "2027-01-02T11:30:00Z",
+    "leaf_hash": "e20d1d12480fa240a2a3e15f3bc0bf2f3f0d36f14df59dfae0190a60442d5ada",
+    "league_code": "SA",
+    "match_id": "401875057"
+   },
+   {
+    "away": "Frosinone",
+    "home": "AS Roma",
+    "kickoff": "2027-01-02T17:00:00Z",
+    "leaf_hash": "3bcc88c9182dff20dfec538dfa373c90810f94367c0cb673a30e7a402ef20bb2",
+    "league_code": "SA",
+    "match_id": "401875076"
+   },
+   {
+    "away": "Stade Rennais",
+    "home": "ESTAC Troyes",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "leaf_hash": "818f833ae29cab4b735802a069738f5ef9ee7874caa6311d21b5a69e925905fe",
+    "league_code": "FL1",
+    "match_id": "401876360"
+   },
+   {
+    "away": "Angers SCO",
+    "home": "Toulouse",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "leaf_hash": "aaf2b15f6cb5755f06e425d3a5d7fac843feac79c3bee8f30a1b8548f45d2d17",
+    "league_code": "FL1",
+    "match_id": "401876361"
+   },
+   {
+    "away": "Le Havre",
+    "home": "Paris FC",
+    "kickoff": "2027-01-03T16:15:00Z",
+    "leaf_hash": "114cf99d1587da1bc74e35719d954f6e96095872b04b73c5080cd61ee9808320",
+    "league_code": "FL1",
+    "match_id": "401876362"
+   },
+   {
+    "away": "OGC Nice",
+    "home": "AS Monaco",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "leaf_hash": "81b399bc38e9a27d7ae6f5f848d9a4f7653074d75921818a5d01ed9e2e868894",
+    "league_code": "FL1",
+    "match_id": "401876363"
+   },
+   {
+    "away": "Auxerre",
+    "home": "FC Lorient",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "leaf_hash": "501f443232fbde135b47ef9b67498dda50bfdc912224b2eec7bd7bf080b43b11",
+    "league_code": "FL1",
+    "match_id": "401876364"
+   },
+   {
+    "away": "RC Strasbourg",
+    "home": "Lille OSC",
+    "kickoff": "2027-01-03T16:15:00Z",
+    "leaf_hash": "759f6b8e6a590e28f3511b9a6778df303829605320f75e8493d058feb9a5a546",
+    "league_code": "FL1",
+    "match_id": "401876365"
+   },
+   {
+    "away": "Olympique Lyon",
+    "home": "Le Mans",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "leaf_hash": "b74a4957bddae00cdb87dfafcb01983fc4a2204e0d869245d8a576ed9c08ef70",
+    "league_code": "FL1",
+    "match_id": "401876366"
+   },
+   {
+    "away": "Olympique Marseille",
+    "home": "Stade Brestois",
+    "kickoff": "2027-01-02T16:00:00Z",
+    "leaf_hash": "2745ae508a8610181905d45c15c987a533a7697a26c7234a80011dbe9291ec4c",
+    "league_code": "FL1",
+    "match_id": "401876367"
+   },
+   {
+    "away": "Aberdeen",
+    "home": "St Mirren",
+    "kickoff": "2027-01-03T14:30:00Z",
+    "leaf_hash": "1a8002e1b95d0f530c2b8901a57cba31e7e97dd41b0ae880f63c58e3e5c7836e",
+    "league_code": "SC0",
+    "match_id": "401878285"
+   },
+   {
+    "away": "Celtic",
+    "home": "Rangers",
+    "kickoff": "2027-01-03T12:00:00Z",
+    "leaf_hash": "1c06faab54ae934771ffadf98f1c2a7e0812ab3a34723afd573f26a4f30ccdfc",
+    "league_code": "SC0",
+    "match_id": "401878286"
+   },
+   {
+    "away": "St Johnstone",
+    "home": "Motherwell",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "6c57c5588ba9f46bd0b4630f3039ae163a8e50d01f9ee325608eedc996cd76f0",
+    "league_code": "SC0",
+    "match_id": "401878287"
+   },
+   {
+    "away": "Kilmarnock",
+    "home": "Hearts",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "adfe1362fce7519a1c17cf2c3ff494a108894486e6934fb53ec0b8cbd8947922",
+    "league_code": "SC0",
+    "match_id": "401878288"
+   },
+   {
+    "away": "Hibernian",
+    "home": "Falkirk",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "25979ae4668aa6cc49e1943c70f2bc91637fa5b4675a6b31de45747031e78057",
+    "league_code": "SC0",
+    "match_id": "401878289"
+   },
+   {
+    "away": "Dundee United",
+    "home": "Dundee",
+    "kickoff": "2027-01-02T12:30:00Z",
+    "leaf_hash": "6de43633e87dcb12ce6b68e2c6f88908a3a5ba95165db9fe6c01eb881b13e7c6",
+    "league_code": "SC0",
+    "match_id": "401878290"
+   },
+   {
+    "away": "Manchester United",
+    "home": "Brighton and Hove Albion",
+    "kickoff": "2027-01-02T12:30:00Z",
+    "leaf_hash": "9c8f56516d64c29e1a136ef460255beaa4fb403b1e59be11d7e16460253d6484",
+    "league_code": "PL",
+    "match_id": "401878728"
+   },
+   {
+    "away": "Aston Villa",
+    "home": "Bournemouth",
+    "kickoff": "2027-01-02T17:30:00Z",
+    "leaf_hash": "df37c67367bc586e105efd2defbf94049d563b3cd39f6c88411e614d705be507",
+    "league_code": "PL",
+    "match_id": "401878729"
+   },
+   {
+    "away": "Hull City",
+    "home": "Sunderland",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "83f62eb23671a3c21de817f3a1e5c00d92cf97ecb820e70656781f45c6744990",
+    "league_code": "PL",
+    "match_id": "401879178"
+   },
+   {
+    "away": "Fulham",
+    "home": "Nottingham Forest",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "742b4e35c3b57bb4cd9be7d6778df0c6c3050ac4a9118f9e809d75409c0c2a40",
+    "league_code": "PL",
+    "match_id": "401879179"
+   },
+   {
+    "away": "Tottenham Hotspur",
+    "home": "Manchester City",
+    "kickoff": "2027-01-03T16:30:00Z",
+    "leaf_hash": "4f0aa8137be9b7d8ec72ff3efe849029e38938a7844d0126d816cde04f9a89f8",
+    "league_code": "PL",
+    "match_id": "401879180"
+   },
+   {
+    "away": "Coventry City",
+    "home": "Liverpool",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "e7135c68907875fc2d3a14be42f8f59579c9844db632a2d28ad0c037bc91deef",
+    "league_code": "PL",
+    "match_id": "401879181"
+   },
+   {
+    "away": "Everton",
+    "home": "Leeds United",
+    "kickoff": "2027-01-01T20:00:00Z",
+    "leaf_hash": "a3fcb63f6c41426290ed642cfbae614659583951ae1c69932332f27c534a6206",
+    "league_code": "PL",
+    "match_id": "401879182"
+   },
+   {
+    "away": "Newcastle United",
+    "home": "Chelsea",
+    "kickoff": "2027-01-03T14:00:00Z",
+    "leaf_hash": "c54ebd448804ffb3d68689c19684784314df3a3982d2f8c370ea01596d26babd",
+    "league_code": "PL",
+    "match_id": "401879183"
+   },
+   {
+    "away": "Crystal Palace",
+    "home": "Brentford",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "08342d7517f1af3b7083de04367e5607500f46657ce7f4a77ad75565d8d65149",
+    "league_code": "PL",
+    "match_id": "401879184"
+   },
+   {
+    "away": "Ipswich Town",
+    "home": "Arsenal",
+    "kickoff": "2027-01-02T15:00:00Z",
+    "leaf_hash": "c0004971aae8fd817fdb74e7dc7536edac692bdee56fc2730cdad601ea5d2011",
+    "league_code": "PL",
+    "match_id": "401879185"
+   },
+   {
+    "away": "Sevilla FC",
+    "home": "Villarreal CF",
+    "kickoff": "2027-01-03T13:00:00Z",
+    "leaf_hash": "0a2bb6f414ac616ff94af6b1143d10323c6327dea8c83721800e4ec70139b37e",
+    "league_code": "PD",
+    "match_id": "401882747"
+   },
+   {
+    "away": "CA Osasuna",
+    "home": "Real Sociedad",
+    "kickoff": "2027-01-02T17:30:00Z",
+    "leaf_hash": "24c75a2791e4ba181cf3abb94ca10be1c0859732d0e4767013c3b042c87047a0",
+    "league_code": "PD",
+    "match_id": "401882748"
+   },
+   {
+    "away": "Getafe CF",
+    "home": "Real Madrid",
+    "kickoff": "2027-01-03T15:15:00Z",
+    "leaf_hash": "b2883c1c84e819a5b357810e2fc583c780a9d5d2ceeb1cba59e9137c5f3dbced",
+    "league_code": "PD",
+    "match_id": "401882749"
+   },
+   {
+    "away": "Atlético Madrid",
+    "home": "Rayo Vallecano",
+    "kickoff": "2027-01-02T13:00:00Z",
+    "leaf_hash": "7de8fcc5325412e3d681227e32bd361b49c68dcf43d3d4e53966f9803299e02f",
+    "league_code": "PD",
+    "match_id": "401882750"
+   },
+   {
+    "away": "Valencia CF",
+    "home": "Levante UD",
+    "kickoff": "2027-01-02T15:15:00Z",
+    "leaf_hash": "a1dc8ee90cb578865a8b57e2477889141cd7e88d55e8c58d7f225ddef860299b",
+    "league_code": "PD",
+    "match_id": "401882753"
+   },
+   {
+    "away": "Barcelona",
+    "home": "Espanyol",
+    "kickoff": "2027-01-02T20:00:00Z",
+    "leaf_hash": "caca77aa9d633e683f7e32b976ac38eb1a6d436dcb42ed091db9baaadfca2de2",
+    "league_code": "PD",
+    "match_id": "401882754"
+   },
+   {
+    "away": "Santa Clara",
+    "home": "Sporting CP",
+    "kickoff": "2027-01-02T20:30:00Z",
+    "leaf_hash": "3b3ce7e1fa2e27250a140bacc45c250656495cdb39ed4ca7edbdd1321cb5b01a",
+    "league_code": "PPL",
+    "match_id": "401885340"
+   },
+   {
+    "away": "Academico Viseu",
+    "home": "Moreirense",
+    "kickoff": "2027-01-03T15:30:00Z",
+    "leaf_hash": "c2f749960b097f04f939575a830afccff92122af1e65e9941788788a1ea6d8cc",
+    "league_code": "PPL",
+    "match_id": "401885353"
+   }
+  ],
+  "count": 41,
+  "generated_at": "2027-01-01T17:07:31Z",
+  "root": "140ea8179d3136d354ba4cc6068f80e1b298ea4da205b1a7906f0c8833245b40",
+  "season_seals": [],
+  "version": 1
+ }
+}
